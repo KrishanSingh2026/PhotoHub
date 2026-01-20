@@ -1,6 +1,6 @@
 # 📸 PhotoHub
 
-A simple photography-themed landing page built with HTML5 and CSS.
+A simple photography-themed landing page built with HTML and CSS.
 
 ## 🚀 Features
 
